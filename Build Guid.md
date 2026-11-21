@@ -10,7 +10,7 @@ __TOOLS/ Materials Needed__
 4) Fume extractor (good practice for health)
 5) Small length of wire (~1ft)
 6) Cutter/ wire stripper
-7) Arduino IDE coding software or VS code
+7) Arduino IDE or VS code
 8) USB A to USB C connector (connects ESP32 to PC)
 9) Laptop __or__ PC needed for uploading code
 10) Micro SD Card to USB-A (for uploading files)
