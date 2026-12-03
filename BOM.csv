@@ -1,16 +1,11 @@
-Item, QTY, UNIT (USD), VENDOR (I shortened the really long ALiExpress links)
-Right angle rotary encoder 20MM, 1, $2.00, https://tinyurl.com/4w5zj7x9
-ESP32-C3 Super Mini, 1, $3.20, https://tinyurl.com/38xyajv4
-DFP Player/ TF Card Reader, 1, $1.90, https://tinyurl.com/mr2xercb
-28*9*4mm 1w 8ohm Speaker, 1, $4.90, https://tinyurl.com/yc5m5yha
-902030 500mAh Lipo Battery, 1, $7.90, https://tinyurl.com/wmr54224
-MCU6050, 1, $2.45, https://tinyurl.com/ep5mutfw
-LED 3mm, 1, $0.04, https://tinyurl.com/yhbuswex
-SPST Switch, 1, $0.10, https://tinyurl.com/mwpac9wk
-Resistor 330ohm, 1, $0.02, https://tinyurl.com/5t5737zy
-Wire 24 AWG/gauge ~1ft, 1, $0.20, https://tinyurl.com/4e8ffd8p
-Rosin Core Solder 1mm 20g, 1, $0.30, https://tinyurl.com/kzau7cdh
-Micro SD card 32GB (atleast 8GB), 1, $5.40, https://tinyurl.com/rpku8h74
-Key Bob PCB, 1, $1.10, https://cart.jlcpcb.com/quote
-,,,
-Total (Per Kit), 1, $33.36, (Likely +$20 to actually buy the components) (this excludes shipping)
+Item,Qty,Supplier,Cost/item,Total Cost,link
+ESP32-C Sueper Mini,2,AliExpress,$2.60,$5.20,https://tinyurl.com/38xyajv4
+"0.96"" OLED Display",2,AliExpress,$2.20,$4.40,https://tinyurl.com/mr2xercb
+DFP Player,2,AliExpress,$1.80,$3.60,https://tinyurl.com/mr2xercb
+28*9*4mm 1w 8ohm Speaker,2,AliExpress,$2.50,$5.00,https://tinyurl.com/yc5m5yha
+902030 500mAh Lipo Battery,2,AliExpress,$4.45,$8.90,https://tinyurl.com/wmr54224
+LED 3mm (100pcs pack),2,AliExpress,$2.10,$4.20,https://tinyurl.com/yhbuswex
+PCB board (lowest order is 5pcs),5,JLCPCB,$0.82,$4.10,https://cart.jlcpcb.com/quote
+SPST switch,2,AliExpress,$1.00,$2.00,https://tinyurl.com/mwpac9wk
+Resistor 330ohm (100pcs pack),2,AliExpress,$0.90,$1.80,https://tinyurl.com/5t5737zy
+Estimated total shipping,1,,,$19.00,
