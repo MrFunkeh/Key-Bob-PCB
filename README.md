@@ -19,8 +19,8 @@ I wanted a fun complex build that was new.
 
 Features
 ----------
-- Simple single blue color OLED display
-- Link with other units
+- Simple blue OLED display
+- Link with other units/ dance
 - Programmable music/ sound files
 - Rotary encoder dial
 - Hug/ squish button
