@@ -90,6 +90,7 @@ Link to Kicad(free): https://www.kicad.org/
 1) Format the Micro SD card to FAT32 on your laptop or PC. (you need a micro SD card to usb-A adapter)
 2) Download the file named mp3 from my repository
 3) Transfer the mp3 files to the SD card
-4) Insert the SD card into the DFPlayer. (there is only one way it goes in, don't force it)
+4) Make sure all of the mp3 files are named (0001.mp3) in increments of one and are all in a main folder named (MP3) on the SD card.
+5) Insert the SD card into the DFPlayer. (there is only one way it goes in, don't force it)
 
    If you don't know how, watch this video: https://www.youtube.com/watch?v=MYjFO_QGdrY
