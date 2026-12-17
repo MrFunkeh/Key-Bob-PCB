@@ -19,16 +19,21 @@ I wanted a fun complex build that was new.
 
 Features
 ----------
-- Simple single color OLED display
-- One button and rotation of an encoder/ knob input
+- Simple single blue color OLED display
+- Link with other units
+- Programmable music/ sound files
+- Rotary encoder dial
+- Hug/ squish button
 - Battery Powerd
 - USB C charging
+- Gyro sensor/ shake sensor
 
   What I learned
   ----------------
   - C++ coding
+  - Designing 3D case
   - Kicad software
-  - Documenting
+  - GitHub documenting
   - Creating BOM
   - Time management
 
@@ -39,6 +44,8 @@ Features
   
 Work In Progress (just needs updated code in future)
 
-- Gyro to detect movement
 - Multipule characters
-- Dance in sync with another Key Bob
+- voltage reader
+- 3D printed case
+- Full code
+- Dance in sync with another Key Bob/ linking
