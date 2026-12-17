@@ -6,10 +6,10 @@ __TOOLS/ Materials Needed__
 -------------------
 1) Soldering iron
 2) Solder __or__ rosin core
-3) Flux (if using regular solder)
+3) Flux
 4) Fume extractor (good practice for health)
-5) Small length of wire (~1ft)
-6) Cutter/ wire stripper
+5) Small length of thin wire (~1ft)
+6) Flush cutter/ wire stripper
 7) Arduino IDE or VS code
 8) USB A to USB C connector (connects ESP32 to PC)
 9) Laptop __or__ PC tower needed for uploading code
