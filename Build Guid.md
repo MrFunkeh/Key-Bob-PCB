@@ -12,7 +12,7 @@ __TOOLS/ Materials Needed__
 6) Cutter/ wire stripper
 7) Arduino IDE or VS code
 8) USB A to USB C connector (connects ESP32 to PC)
-9) Laptop __or__ PC needed for uploading code
+9) Laptop __or__ PC tower needed for uploading code
 10) Micro SD Card to USB-A (for uploading files)
 
    If you __don't__ have any of these please borrow them, __or__ buy them from a supplier like AliExpress or Amazon.
